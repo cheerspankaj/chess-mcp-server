@@ -2,13 +2,15 @@ Install this MCP server by adding the following JSON code to your JSON config fi
 
 ''' json
 
- "chess.com": {
-      "command": "uvx",
+"chess.com": {
+      "command": "/Users/pankaj/.local/bin/uv",
       "args": [
-        "--from",
-        "git+https://github.com/cheerspankaj/chess-mcp-server.git",
+        "--directory",
+        "/Users/pankaj/Documents/Learning/MCP/MCP-MasterClass/Learning/MCP-BUILD-CHESS-SERVER",
+        "run",
         "chess"
       ]
     }
+  }
 
 '''
