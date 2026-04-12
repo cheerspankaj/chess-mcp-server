@@ -1,6 +1,6 @@
 Install this MCP server by adding the following JSON code to your JSON config file
 
-''' json
+``` json
 
  "chess.com": {
       "command": "uvx",
@@ -11,4 +11,4 @@ Install this MCP server by adding the following JSON code to your JSON config fi
       ]
     }
 
-'''
+```
